@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/App.Header"
+            android:text="New lab test" />
+
+        <TextView
+            android:id="@+id/formSubtitle"
+            style="@style/App.Subheader"
+            android:text="Doctors pick from these when ordering a test." />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/App.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:paddingTop="4dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Lab test ID">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/labTestId"
+                        style="@style/App.Field"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Test name"
+                    app:startIconDrawable="@drawable/ic_flask">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/labTestName"
+                        style="@style/App.Field"
+                        android:inputType="text|textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="What it's for">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/labTestDescription"
+                        style="@style/App.Field"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:gravity="top"
+                        android:maxLines="6"
+                        android:minLines="3" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/addButton"
+            style="@style/App.Button"
+            android:text="Save lab test" />
+    </LinearLayout>
+</ScrollView>

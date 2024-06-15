@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1E40AF</color>
+    <color name="primary_deep">#172554</color>
+    <color name="primary_light">#DBEAFE</color>
+    <color name="accent">#0D9488</color>
+
+    <!-- Surfaces and text -->
+    <color name="background">#F4F7FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="stroke">#E3E8EF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_header">#BFDBFE</color>
+    <color name="danger">#DC2626</color>
+
+    <!-- Soft background + strong foreground pairs -->
+    <color name="tint_blue_bg">#DBEAFE</color>
+    <color name="tint_blue_fg">#1D4ED8</color>
+    <color name="tint_teal_bg">#CCFBF1</color>
+    <color name="tint_teal_fg">#0F766E</color>
+    <color name="tint_orange_bg">#FFEDD5</color>
+    <color name="tint_orange_fg">#C2410C</color>
+    <color name="tint_purple_bg">#EDE9FE</color>
+    <color name="tint_purple_fg">#6D28D9</color>
+    <color name="tint_pink_bg">#FCE7F3</color>
+    <color name="tint_pink_fg">#BE185D</color>
+    <color name="tint_green_bg">#DCFCE7</color>
+    <color name="tint_green_fg">#15803D</color>
+    <color name="tint_grey_bg">#F1F5F9</color>
+    <color name="tint_grey_fg">#475569</color>
+</resources>

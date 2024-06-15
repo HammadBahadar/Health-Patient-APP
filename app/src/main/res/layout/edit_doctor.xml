@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/App.Header"
+            android:text="Edit doctor" />
+
+        <TextView
+            android:id="@+id/formSubtitle"
+            style="@style/App.Subheader"
+            android:text="Leave the password empty to keep the current one." />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/App.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:paddingTop="4dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Doctor ID">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorUpdateId"
+                        style="@style/App.Field"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Name (used to log in)"
+                    app:startIconDrawable="@drawable/ic_person">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorName"
+                        style="@style/App.Field"
+                        android:inputType="textPersonName|textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Email"
+                    app:startIconDrawable="@drawable/ic_email">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorEmail"
+                        style="@style/App.Field"
+                        android:inputType="textEmailAddress" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Phone number"
+                    app:startIconDrawable="@drawable/ic_phone">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorPhoneNumber"
+                        style="@style/App.Field"
+                        android:inputType="phone" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Speciality"
+                    app:startIconDrawable="@drawable/ic_hospital">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorSpeciality"
+                        style="@style/App.Field"
+                        android:inputType="text|textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Schedule (e.g. Mon-Fri, 9am-5pm)"
+                    app:startIconDrawable="@drawable/ic_time">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorSchedule"
+                        style="@style/App.Field"
+                        android:inputType="text" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Consultation fee"
+                    app:startIconDrawable="@drawable/ic_money">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorConsultationFee"
+                        style="@style/App.Field"
+                        android:inputType="numberDecimal" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView
+                    style="@style/App.Label"
+                    android:text="Department" />
+
+                <Spinner
+                    android:id="@+id/updateSpinnerDep"
+                    style="@style/App.Spinner" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="New password (optional)"
+                    app:startIconDrawable="@drawable/ic_lock">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/doctorPassword"
+                        style="@style/App.Field"
+                        android:inputType="textPassword" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/updateButton"
+            style="@style/App.Button"
+            android:text="Save changes" />
+
+        <Button
+            android:id="@+id/delButton"
+            style="@style/App.Button.Danger"
+            android:text="Remove doctor" />
+    </LinearLayout>
+</ScrollView>

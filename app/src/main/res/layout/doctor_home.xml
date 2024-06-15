@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    tools:context=".DoctorHomeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <include layout="@layout/home_header" />
+
+        <TextView
+            style="@style/App.SectionTitle"
+            android:text="Quick actions" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/viewBookAppointment"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon"
+                        android:contentDescription="Appointments"
+                        android:src="@drawable/ic_calendar" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Appointments" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Your patients by day" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/viewPatientHistory"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon.Teal"
+                        android:contentDescription="Patient history"
+                        android:src="@drawable/ic_history" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Patient history" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Consultations and results" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/changePassword"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon.Purple"
+                        android:contentDescription="Password"
+                        android:src="@drawable/ic_key" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Password" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Change your password" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/logOut"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon.Pink"
+                        android:contentDescription="Log out"
+                        android:src="@drawable/ic_logout" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Log out" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Sign out securely" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

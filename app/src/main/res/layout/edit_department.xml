@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/App.Header"
+            android:text="Edit department" />
+
+        <TextView
+            android:id="@+id/formSubtitle"
+            style="@style/App.Subheader"
+            android:text="The ID can't change, but you can rename it." />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/App.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:paddingTop="4dp">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Department ID">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/eDepId"
+                        style="@style/App.Field"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/App.TextField"
+                    android:hint="Department name"
+                    app:startIconDrawable="@drawable/ic_building">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/eDepName"
+                        style="@style/App.Field"
+                        android:inputType="text|textCapWords" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/updateButtonDep"
+            style="@style/App.Button"
+            android:text="Save changes" />
+
+        <Button
+            android:id="@+id/delButtonDep"
+            style="@style/App.Button.Danger"
+            android:text="Delete department" />
+    </LinearLayout>
+</ScrollView>

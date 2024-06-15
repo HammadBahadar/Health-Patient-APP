@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    tools:context=".PatientHomeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <include layout="@layout/home_header" />
+
+        <TextView
+            style="@style/App.SectionTitle"
+            android:text="Quick actions" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/appointment"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon"
+                        android:contentDescription="Find a doctor"
+                        android:src="@drawable/ic_search" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Find a doctor" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Search and book a visit" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/myAppointments"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon.Teal"
+                        android:contentDescription="My appointments"
+                        android:src="@drawable/ic_calendar" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="My appointments" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="View or cancel visits" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/medicPrescription"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon.Purple"
+                        android:contentDescription="Prescriptions"
+                        android:src="@drawable/ic_clipboard" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Medical history" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Visits and prescriptions" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/labResult1"
+                style="@style/App.Tile">
+
+                <LinearLayout style="@style/App.TileBody">
+
+                    <ImageView
+                        style="@style/App.TileIcon.Orange"
+                        android:contentDescription="Lab results"
+                        android:src="@drawable/ic_document" />
+
+                    <TextView
+                        style="@style/App.TileTitle"
+                        android:text="Lab results" />
+
+                    <TextView
+                        style="@style/App.TileCaption"
+                        android:text="Your test reports" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

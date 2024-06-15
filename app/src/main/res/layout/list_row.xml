@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One row design for every list. -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/App.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="4dp"
+    android:layout_marginTop="5dp"
+    android:layout_marginEnd="4dp"
+    android:layout_marginBottom="5dp"
+    app:cardCornerRadius="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="14dp">
+
+        <TextView
+            android:id="@+id/rowAvatar"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_icon_circle"
+            android:fontFamily="@font/inter_semibold"
+            android:gravity="center"
+            android:textSize="15sp"
+            tools:backgroundTint="@color/tint_blue_bg"
+            tools:text="AK"
+            tools:textColor="@color/tint_blue_fg" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/rowTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter_semibold"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp"
+                    tools:text="Dr. Sara Ahmed" />
+
+                <TextView
+                    android:id="@+id/rowBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_badge"
+                    android:fontFamily="@font/inter_semibold"
+                    android:paddingStart="10dp"
+                    android:paddingTop="3dp"
+                    android:paddingEnd="10dp"
+                    android:paddingBottom="3dp"
+                    android:textSize="12sp"
+                    tools:backgroundTint="@color/tint_green_bg"
+                    tools:text="Today"
+                    tools:textColor="@color/tint_green_fg" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/rowLine1"
+                style="@style/App.RowLine"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/text_primary"
+                tools:text="Cardiology · Heart" />
+
+            <TextView
+                android:id="@+id/rowLine2"
+                style="@style/App.RowLine"
+                tools:text="2026-12-03 at 10:30" />
+
+            <TextView
+                android:id="@+id/rowLine3"
+                style="@style/App.RowLine" />
+
+            <TextView
+                android:id="@+id/rowLine4"
+                style="@style/App.RowLine" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/rowChevron"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="4dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/text_secondary" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

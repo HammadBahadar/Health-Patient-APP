@@ -1,0 +1,23 @@
+# Android Studio / IntelliJ (personal settings - everyone's are different)
+*.iml
+.idea/
+
+# Gradle and build output
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Machine-specific config (SDK path etc.)
+local.properties
+
+# Built apps and signing keys - never commit these
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# OS clutter
+.DS_Store
+Thumbs.db
